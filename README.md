@@ -84,25 +84,15 @@
 ## <img src="https://api.iconify.design/lucide/link.svg?color=%2303CEA4" width="18" height="18" alt="" />&nbsp;Let’s Connect &amp; Collab
 
 <p align="center">
-  <a href="https://linkedin.com/in/kangcandraa">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://youtube.com/candraherdiansyah">
-    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
-  </a>
-  <a href="https://x.com/kangcandra_">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://medium.com/@candraherdiansyah14">
-    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="https://instagram.com/kangcandra_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
+  <a href="https://linkedin.com/in/kangcandraa"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://youtube.com/candraherdiansyah"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://x.com/kangcandra_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://medium.com/@candraherdiansyah14"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://instagram.com/kangcandra_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <br />
 
 <p align="center">
-  <img src="https://api.iconify.design/lucide/coffee.svg?color=%2303CEA4" width="14" height="14" alt="" />&nbsp;<sub><strong>Kace</strong> — Crafted in Bandung, Indonesia</sub>
+  <img src="https://api.iconify.design/lucide/coffee.svg?color=%2303CEA4" width="14" height="14" alt="" />&nbsp;<strong>Kace</strong> — Crafted in Bandung, Indonesia
 </p>
