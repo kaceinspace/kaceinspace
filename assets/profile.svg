@@ -1,0 +1,444 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 676" width="880" height="676" role="img" aria-label="Candra Herdiansyah (Kace) - Full-Stack Developer and Educator from Bandung, Indonesia">
+  <defs>
+    <clipPath id="trayClip">
+      <rect x="0" y="0" width="880" height="676" rx="22" />
+    </clipPath>
+    <clipPath id="heroClip">
+      <rect x="18" y="18" width="548" height="212" rx="16" />
+    </clipPath>
+    <clipPath id="emblemClip">
+      <rect x="578" y="18" width="284" height="212" rx="16" />
+    </clipPath>
+
+    <radialGradient id="trayGlowBlue" cx="12%" cy="8%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="trayGlowGreen" cx="88%" cy="92%" r="44%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#090E1A" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="heroGlowBlue" cx="0%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#0D1526" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="heroGlowGold" cx="95%" cy="100%" r="48%">
+      <stop offset="0%" stop-color="#FACC15" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D1526" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="emblemGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#22C55E" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0D1526" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#131D33" />
+      <stop offset="100%" stop-color="#0D1526" />
+    </linearGradient>
+    <linearGradient id="glassBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03" />
+    </linearGradient>
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0" />
+      <stop offset="35%" stop-color="#3B82F6" stop-opacity="0.7" />
+      <stop offset="65%" stop-color="#22C55E" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#FACC15" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="kcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#22C55E" />
+    </linearGradient>
+
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#475569" opacity="0.32" />
+    </pattern>
+  </defs>
+
+  
+  <g clip-path="url(#trayClip)">
+    <rect x="0" y="0" width="880" height="676" fill="#090E1A" />
+    <rect x="0" y="0" width="880" height="676" fill="url(#trayGlowBlue)" />
+    <rect x="0" y="0" width="880" height="676" fill="url(#trayGlowGreen)" />
+
+    
+    <g clip-path="url(#heroClip)">
+      <rect x="18" y="18" width="548" height="212" fill="url(#cardBg)" />
+      <rect x="18" y="18" width="548" height="212" fill="url(#heroGlowBlue)" />
+      <rect x="18" y="18" width="548" height="212" fill="url(#heroGlowGold)" />
+      <rect x="18" y="18" width="548" height="212" fill="url(#dotGrid)" />
+      <rect x="18" y="18" width="548" height="2" fill="url(#topSheen)" />
+    </g>
+    <rect x="18.5" y="18.5" width="547" height="211" rx="15.5" fill="none" stroke="url(#glassBorder)" stroke-width="1" />
+
+    
+    <rect x="40" y="38" width="132" height="24" rx="12" fill="#052E16" fill-opacity="0.7" stroke="#22C55E" stroke-opacity="0.35" stroke-width="1" />
+    <circle cx="53" cy="50" r="3" fill="#4ADE80">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="64" y="53.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#4ADE80">OPEN TO COLLAB</text>
+
+    
+    <text x="544" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#64748B">@kaceinspace</text>
+
+    
+    <text x="40" y="114" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" letter-spacing="-1" fill="#F8FAFC">Candra Herdiansyah</text>
+
+    <text x="40" y="144" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="14">
+      <tspan fill="#94A3B8">Known as </tspan>
+      <tspan fill="#FACC15" font-weight="700">Kace</tspan>
+      <tspan fill="#475569">  ·  </tspan>
+      <tspan fill="#CBD5E1" font-weight="500">Full-Stack Developer &amp; Educator</tspan>
+    </text>
+
+    <text x="40" y="176" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">Building practical web &amp; mobile software, mentoring</text>
+    <text x="40" y="196" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94A3B8">the next generation of engineers from Bandung, Indonesia.</text>
+
+    
+    <g clip-path="url(#emblemClip)">
+      <rect x="578" y="18" width="284" height="212" fill="url(#cardBg)" />
+      <rect x="578" y="18" width="284" height="212" fill="url(#emblemGlow)" />
+      <circle cx="720" cy="100" r="84" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" />
+      <circle cx="720" cy="100" r="58" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.6" />
+      <circle cx="662" cy="100" r="2.2" fill="#3B82F6" />
+      <circle cx="778" cy="100" r="2.2" fill="#22C55E" />
+    </g>
+    <rect x="578.5" y="18.5" width="283" height="211" rx="15.5" fill="none" stroke="url(#glassBorder)" stroke-width="1" />
+
+    
+    <rect x="680" y="60" width="80" height="80" rx="22" fill="#0B1325" stroke="url(#glassBorder)" stroke-width="1.2" />
+    <path d="M 696 83 L 696 117 M 714 83 L 698 100 L 714 117" fill="none" stroke="url(#kcGrad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 744.8 91.2 A 12.5 12.5 0 1 0 744.8 108.8" fill="none" stroke="#F8FAFC" stroke-width="4.2" stroke-linecap="round" />
+    <circle cx="744" cy="100" r="2.8" fill="#FACC15" />
+
+    <text x="720" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="5" fill="#E2E8F0">KACE</text>
+    <text x="720" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" letter-spacing="0.9" fill="#64748B">BANDUNG, ID  ·  UTC+7</text>
+
+    
+    <rect x="18" y="242" width="273" height="128" rx="16" fill="url(#cardBg)" />
+    <rect x="18.5" y="242.5" width="272" height="127" rx="15.5" fill="none" stroke="url(#glassBorder)" stroke-width="1" />
+    <rect x="38" y="262" width="32" height="32" rx="9" fill="#172554" fill-opacity="0.75" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1" />
+    <path d="M 46 277.5 L 54 273 L 62 277.5 L 54 282 Z M 49.5 280 V 283.5 C 49.5 284.3 51.5 285.5 54 285.5 C 56.5 285.5 58.5 284.3 58.5 283.5 V 280 M 62 277.5 V 282" fill="none" stroke="#60A5FA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="80" y="281.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#60A5FA">01 · EDUCATOR</text>
+    <text x="38" y="317" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Educator &amp; IT Support</text>
+    <text x="38" y="336" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Teaching software dev &amp; IT.</text>
+    <text x="38" y="352" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Mentoring Laravel, Flutter &amp; Web.</text>
+
+    
+    <rect x="303" y="242" width="274" height="128" rx="16" fill="url(#cardBg)" />
+    <rect x="303.5" y="242.5" width="273" height="127" rx="15.5" fill="none" stroke="url(#glassBorder)" stroke-width="1" />
+    <rect x="323" y="262" width="32" height="32" rx="9" fill="#052E16" fill-opacity="0.75" stroke="#22C55E" stroke-opacity="0.35" stroke-width="1" />
+    <path d="M 334 275 L 330.5 278 L 334 281 M 344 275 L 347.5 278 L 344 281 M 340.5 273.5 L 337.5 282.5" fill="none" stroke="#4ADE80" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="365" y="281.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#4ADE80">02 · ENGINEER</text>
+    <text x="323" y="317" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Full-Stack &amp; Mobile</text>
+    <text x="323" y="336" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Building web apps, REST APIs &amp;</text>
+    <text x="323" y="352" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">cross-platform mobile software.</text>
+
+    
+    <rect x="589" y="242" width="273" height="128" rx="16" fill="url(#cardBg)" />
+    <rect x="589.5" y="242.5" width="272" height="127" rx="15.5" fill="none" stroke="url(#glassBorder)" stroke-width="1" />
+    <rect x="609" y="262" width="32" height="32" rx="9" fill="#422006" fill-opacity="0.7" stroke="#FACC15" stroke-opacity="0.35" stroke-width="1" />
+    <path d="M 617 278 H 620 L 622 273.5 L 625.5 282.5 L 627.5 278 H 632" fill="none" stroke="#FACC15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="651" y="281.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#FACC15">03 · OFF KEYBOARD</text>
+    <text x="609" y="317" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Always in Motion</text>
+    <text x="609" y="336" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Football, distance running,</text>
+    <text x="609" y="352" font-family="ui-sans-serif, system-ui, -apple-system, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">good books &amp; gaming.</text>
+
+    
+    <rect x="18" y="382" width="844" height="276" rx="16" fill="url(#cardBg)" />
+    <rect x="18.5" y="382.5" width="843" height="275" rx="15.5" fill="none" stroke="url(#glassBorder)" stroke-width="1" />
+
+    <text x="40" y="408" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="700" letter-spacing="1.4" fill="#94A3B8">STACK &amp; TOOLKIT</text>
+    <text x="840" y="408" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748B">28 technologies  ·  5 domains</text>
+    <line x1="40" y1="422" x2="840" y2="422" stroke="#1E293B" stroke-width="1" />
+
+    
+    <line x1="40" y1="474" x2="840" y2="474" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+    <line x1="40" y1="518" x2="840" y2="518" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+    <line x1="40" y1="562" x2="840" y2="562" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+    <line x1="40" y1="606" x2="840" y2="606" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55" />
+
+    
+    <circle cx="44" cy="452" r="2.8" fill="#60A5FA" />
+    <text x="54" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#60A5FA">FRONTEND</text>
+
+    
+    <rect x="166" y="438" width="63" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(174, 445) scale(0.5833)">
+      <path d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" fill="#E34F26" />
+      <path d="M12 3.5v16.9l5.9-1.6L19.4 3.5H12z" fill="#EF652A" />
+      <path d="M7.2 7h9.6l-.3 2.5H9.6l.2 2.4h6.4l-.6 5.6-3.6 1-3.6-1-.2-2.7h2.4l.1 1.1 1.3.4 1.3-.4.2-2H7.6L7.2 7z" fill="#FFFFFF" />
+    </g>
+    <text x="194" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">HTML</text>
+
+    
+    <rect x="237" y="438" width="57" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(245, 445) scale(0.5833)">
+      <path d="M3 2l1.6 18L12 22l7.4-2L21 2H3z" fill="#1572B6" />
+      <path d="M12 3.5v16.9l5.9-1.6L19.4 3.5H12z" fill="#33A9DC" />
+      <path d="M7.2 6.8h9.6l-.9 10.6-3.9 1.1-3.9-1.1-.2-2.6h2.3l.1 1 1.7.5 1.7-.5.2-2.3H8.8l-.2-2.2h5.3l.2-2.1H7.4z" fill="#FFFFFF" />
+    </g>
+    <text x="265" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">CSS</text>
+
+    
+    <rect x="302" y="438" width="87" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(310, 445) scale(0.5833)">
+      <path d="M12 6c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C15.6 7.2 14.5 6 12 6zm-5 6c-2.7 0-4.3 1.3-5 4 1-1.3 2.2-1.8 3.5-1.5.8.2 1.3.7 1.9 1.3 1 1 2.1 2.2 4.6 2.2 2.7 0 4.3-1.3 5-4-1 1.3-2.2 1.8-3.5 1.5-.8-.2-1.3-.7-1.9-1.3C10.6 13.2 9.5 12 7 12z" fill="#38BDF8" />
+    </g>
+    <text x="330" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Tailwind</text>
+
+    
+    <rect x="397" y="438" width="51" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(405, 445) scale(0.5833)">
+      <rect x="2" y="2" width="20" height="20" rx="2.5" fill="#F7DF1E" />
+      <path d="M12.2 11.5v5.1c0 1.4-.8 2.2-2.2 2.2-1 0-1.7-.4-2.1-1.1" fill="none" stroke="#0F172A" stroke-width="2" stroke-linecap="square" />
+      <path d="M19 12.8c-.3-.6-1-1-1.9-1-1.1 0-1.8.5-1.8 1.3 0 .8.6 1.2 1.8 1.6 1.5.5 2.3 1.1 2.3 2.3 0 1.3-1 2.1-2.5 2.1-1.2 0-2.1-.5-2.5-1.4" fill="none" stroke="#0F172A" stroke-width="1.9" stroke-linecap="round" />
+    </g>
+    <text x="425" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">JS</text>
+
+    
+    <rect x="456" y="438" width="51" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(464, 445) scale(0.5833)">
+      <rect x="2" y="2" width="20" height="20" rx="2.5" fill="#3178C6" />
+      <path d="M6.5 11.8h6.2M9.6 11.8v7" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="square" />
+      <path d="M19.2 13c-.3-.7-1-1.1-1.9-1.1-1.1 0-1.8.5-1.8 1.3 0 .8.6 1.2 1.8 1.6 1.5.5 2.2 1.1 2.2 2.2 0 1.3-1 2.1-2.4 2.1-1.2 0-2-.5-2.4-1.3" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" />
+    </g>
+    <text x="484" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">TS</text>
+
+    
+    <rect x="515" y="438" width="69" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(523, 445) scale(0.5833)">
+      <circle cx="12" cy="12" r="2.2" fill="#61DAFB" />
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.7" fill="none" stroke="#61DAFB" stroke-width="1.5" />
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.7" fill="none" stroke="#61DAFB" stroke-width="1.5" transform="rotate(60 12 12)" />
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.7" fill="none" stroke="#61DAFB" stroke-width="1.5" transform="rotate(120 12 12)" />
+    </g>
+    <text x="543" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">React</text>
+
+    
+    <rect x="592" y="438" width="81" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(600, 445) scale(0.5833)">
+      <circle cx="12" cy="12" r="9.8" fill="#000000" stroke="#F8FAFC" stroke-width="1.3" />
+      <path d="M8.5 16.5V7.8l8.7 11.4" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="15.5" y1="7.8" x2="15.5" y2="14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+    </g>
+    <text x="620" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Next.js</text>
+
+    
+    <rect x="681" y="438" width="57" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(689, 445) scale(0.5833)">
+      <path d="M2 4h4l6 10.4L18 4h4L12 21.3 2 4z" fill="#41B883" />
+      <path d="M6 4h3.7L12 8l2.3-4H18l-6 10.4L6 4z" fill="#47627E" />
+    </g>
+    <text x="709" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Vue</text>
+
+    
+    <rect x="746" y="438" width="63" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(754, 445) scale(0.5833)">
+      <polygon points="2.5,19.5 9.8,6 17.1,19.5" fill="none" stroke="#00DC82" stroke-width="2.1" stroke-linejoin="round" />
+      <polygon points="10.2,19.5 15.8,9.2 21.5,19.5" fill="#162238" stroke="#00DC82" stroke-width="2.1" stroke-linejoin="round" />
+    </g>
+    <text x="774" y="455.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Nuxt</text>
+
+    
+    <circle cx="44" cy="496" r="2.8" fill="#4ADE80" />
+    <text x="54" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#4ADE80">BACKEND</text>
+
+    
+    <rect x="166" y="482" width="57" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(174, 489) scale(0.5833)">
+      <ellipse cx="12" cy="12" rx="11" ry="6.2" fill="#777BB4" />
+      <text x="12" y="14.6" text-anchor="middle" font-family="ui-sans-serif, system-ui, Arial, sans-serif" font-size="8.2" font-weight="900" font-style="italic" fill="#FFFFFF">php</text>
+    </g>
+    <text x="194" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">PHP</text>
+
+    
+    <rect x="231" y="482" width="81" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(239, 489) scale(0.5833)">
+      <path d="M3 4.5L6.5 2.5L10 4.5V11.2L13.5 13.2L17 11.2L20.5 13.2V17L13.5 21L3 15Z" fill="none" stroke="#FF2D20" stroke-width="1.65" stroke-linejoin="round" />
+      <path d="M3 4.5L6.5 6.5L10 4.5M6.5 6.5V13.2L13.5 17.2V21M13.5 17.2L20.5 13.2M13.5 13.2V17.2M6.5 13.2L10 11.2" fill="none" stroke="#FF2D20" stroke-width="1.5" stroke-linejoin="round" />
+    </g>
+    <text x="259" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Laravel</text>
+
+    
+    <rect x="320" y="482" width="81" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(328, 489) scale(0.5833)">
+      <polygon points="12,2.2 20.5,7.1 20.5,16.9 12,21.8 3.5,16.9 3.5,7.1" fill="none" stroke="#5FA04E" stroke-width="2" stroke-linejoin="round" />
+      <text x="12" y="14.7" text-anchor="middle" font-family="ui-sans-serif, system-ui, Arial, sans-serif" font-size="8" font-weight="900" fill="#8CC84B">JS</text>
+    </g>
+    <text x="348" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Node.js</text>
+
+    
+    <rect x="409" y="482" width="81" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(417, 489) scale(0.5833)">
+      <text x="12" y="15.8" text-anchor="middle" font-family="ui-sans-serif, system-ui, &#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="13.5" font-weight="300" letter-spacing="-0.5" fill="#F8FAFC">ex</text>
+    </g>
+    <text x="437" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Express</text>
+
+    
+    <rect x="498" y="482" width="75" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(506, 489) scale(0.5833)">
+      <path d="M11.9 2.8c-4.7 0-4.4 2-4.4 2v2.1h4.5v.7H5.7s-3-.3-3 4.4 2.6 4.5 2.6 4.5h1.6v-2.2s-.1-2.6 2.5-2.6h4.4s2.4 0 2.4-2.4V5.2s.4-2.4-4.3-2.4z" fill="#3776AB" />
+      <circle cx="9.6" cy="5.1" r="0.9" fill="#162238" />
+      <path d="M12.1 21.2c4.7 0 4.4-2 4.4-2v-2.1H12v-.7h6.3s3 .3 3-4.4-2.6-4.5-2.6-4.5h-1.6v2.2s.1 2.6-2.5 2.6h-4.4s-2.4 0-2.4 2.4v4.1s-.4 2.4 4.3 2.4z" fill="#FFD43B" />
+      <circle cx="14.4" cy="18.9" r="0.9" fill="#162238" />
+    </g>
+    <text x="526" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Python</text>
+
+    
+    <rect x="581" y="482" width="51" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(589, 489) scale(0.5833)">
+      <line x1="1" y1="9.6" x2="4.8" y2="9.6" stroke="#00ADD8" stroke-width="1.4" stroke-linecap="round" />
+      <line x1="0.4" y1="12.2" x2="4.6" y2="12.2" stroke="#00ADD8" stroke-width="1.4" stroke-linecap="round" />
+      <line x1="2" y1="14.8" x2="4.8" y2="14.8" stroke="#00ADD8" stroke-width="1.4" stroke-linecap="round" />
+      <text x="14.2" y="15.7" text-anchor="middle" font-family="ui-sans-serif, system-ui, Arial, sans-serif" font-size="11.2" font-weight="900" font-style="italic" letter-spacing="-0.6" fill="#00ADD8">GO</text>
+    </g>
+    <text x="609" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Go</text>
+
+    
+    <rect x="640" y="482" width="57" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(648, 489) scale(0.5833)">
+      <path d="M8.5 5.2C6.4 5.2 5.9 6.6 5.9 8.3v1.6c0 1.2-.6 1.8-1.7 2.1 1.1.3 1.7.9 1.7 2.1v1.6c0 1.7.5 3.1 2.6 3.1" fill="none" stroke="#4ADE80" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M15.5 5.2c2.1 0 2.6 1.4 2.6 3.1v1.6c0 1.2.6 1.8 1.7 2.1-1.1.3-1.7.9-1.7 2.1v1.6c0 1.7-.5 3.1-2.6 3.1" fill="none" stroke="#4ADE80" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="12" cy="12" r="2.1" fill="#4ADE80" />
+    </g>
+    <text x="668" y="499.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">API</text>
+
+    
+    <circle cx="44" cy="540" r="2.8" fill="#FACC15" />
+    <text x="54" y="543.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#FACC15">MOBILE</text>
+
+    
+    <rect x="166" y="526" width="81" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(174, 533) scale(0.5833)">
+      <path d="M14.3 2.5L4.5 12.3l3 3 12.8-12.8h-6z" fill="#54C5F8" />
+      <path d="M14.3 11.4L9 16.7l3 3 8.3-8.3h-6z" fill="#54C5F8" />
+      <path d="M12 19.7l2.3 2.3h6L15 16.7l-3 3z" fill="#0288D1" />
+      <path d="M9 16.7l3-3 3 3-3 3-3-3z" fill="#29B6F6" />
+    </g>
+    <text x="194" y="543.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Flutter</text>
+
+    
+    <rect x="255" y="526" width="63" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(263, 533) scale(0.5833)">
+      <path d="M6.2 6.2L15.6 2.5 21 7.9 17.5 17.5 6.2 6.2z" fill="#29B6F6" />
+      <path d="M6.2 6.2L17.5 17.5 12 21.5 6.2 15.7 6.2 6.2z" fill="#0175C2" />
+      <path d="M2.5 12l3.7-5.8v9.5L2.5 12z" fill="#40C4FF" />
+    </g>
+    <text x="283" y="543.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Dart</text>
+
+    
+    <rect x="326" y="526" width="112" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(334, 533) scale(0.5833)">
+      <circle cx="12" cy="12" r="2.2" fill="#61DAFB" />
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.7" fill="none" stroke="#61DAFB" stroke-width="1.5" />
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.7" fill="none" stroke="#61DAFB" stroke-width="1.5" transform="rotate(60 12 12)" />
+      <ellipse cx="12" cy="12" rx="9.5" ry="3.7" fill="none" stroke="#61DAFB" stroke-width="1.5" transform="rotate(120 12 12)" />
+    </g>
+    <text x="354" y="543.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">React Native</text>
+
+    
+    <rect x="446" y="526" width="63" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(454, 533) scale(0.5833)">
+      <path d="M6 12.8h9.8v2.2c0 2.6-2 4.5-4.9 4.5S6 17.6 6 15v-2.2z" fill="#5382A1" />
+      <path d="M15.8 13.5h1.6a1.9 1.9 0 0 1 0 3.8h-1.6" fill="none" stroke="#5382A1" stroke-width="1.6" />
+      <path d="M4.5 20.5h12.8" stroke="#5382A1" stroke-width="1.7" stroke-linecap="round" />
+      <path d="M9.6 10.6c-1.1-1.3 1-2.5-.1-4.1M12.8 10.6c-1-1.2.9-2.4-.1-3.8" fill="none" stroke="#F89820" stroke-width="1.6" stroke-linecap="round" />
+    </g>
+    <text x="474" y="543.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Java</text>
+
+    
+    <circle cx="44" cy="584" r="2.8" fill="#38BDF8" />
+    <text x="54" y="587.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#38BDF8">DATA &amp; CLOUD</text>
+
+    
+    <rect x="166" y="570" width="69" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(174, 577) scale(0.5833)">
+      <path d="M4.8 16.9c1.9-1.1 3.7-3.4 4.8-6.1 1.1-2.8 3.2-4.7 6.3-4.6 1.8 0 3.3.9 4.5 2.7-.8.5-1.7.8-2.9.8-.8 1.5-2.1 2.8-3.8 3.5-1.6.7-3.3 1-5 1.1-1.2.1-2.4.9-3.9 2.6z" fill="none" stroke="#00A8C8" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M4.8 16.9l-2.3-1.4m2.3 1.4l-1.5 2.5" fill="none" stroke="#00A8C8" stroke-width="1.65" stroke-linecap="round" />
+      <path d="M11.9 7.1l-.8-2.9 3.1 2.1" fill="none" stroke="#00A8C8" stroke-width="1.6" stroke-linejoin="round" />
+      <path d="M13.5 11.4c-.3 1.3-.9 2.3-1.7 3" fill="none" stroke="#F29111" stroke-width="1.65" stroke-linecap="round" />
+      <circle cx="17.1" cy="7.9" r="0.7" fill="#F29111" />
+    </g>
+    <text x="194" y="587.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">MySQL</text>
+
+    
+    <rect x="243" y="570" width="99" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(251, 577) scale(0.5833)">
+      <path d="M9.5 6.8C7.2 4.3 3.5 5 3.5 8.5c0 3 1.7 5.5 4.2 6.3" fill="none" stroke="#6099CC" stroke-width="1.9" stroke-linecap="round" />
+      <path d="M14.5 6.8C16.8 4.3 20.5 5 20.5 8.5c0 3-1.7 5.5-4.2 6.3" fill="none" stroke="#6099CC" stroke-width="1.9" stroke-linecap="round" />
+      <path d="M8.5 7.5c0-2.2 1.6-3.5 3.5-3.5s3.5 1.3 3.5 3.5v4.5c0 2.5-.6 4.8-1.5 7.2-.4 1-.9 1.6-1.8 1.6-.9 0-1.3-.8-1-2 .4-1.3.4-2.5.1-3.5H10.5c-.9 0-2-.9-2-2.2V7.5z" fill="#336791" stroke="#6099CC" stroke-width="1.5" stroke-linejoin="round" />
+      <circle cx="10.4" cy="9.2" r="0.8" fill="#FFFFFF" />
+      <circle cx="13.6" cy="9.2" r="0.8" fill="#FFFFFF" />
+    </g>
+    <text x="271" y="587.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">PostgreSQL</text>
+
+    
+    <rect x="350" y="570" width="87" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(358, 577) scale(0.5833)">
+      <path d="M13.5 21.5c-.5.6-1.5.2-1.5-.6V13.5h8.2c1.1 0 1.7 1.3.9 2.1l-7.6 5.9z" fill="#3ECF8E" />
+      <path d="M10.5 2.5c.5-.6 1.5-.2 1.5.6v7.4H3.8c-1.1 0-1.7-1.3-.9-2.1l7.6-5.9z" fill="#24B47E" />
+    </g>
+    <text x="378" y="587.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Supabase</text>
+
+    
+    <rect x="445" y="570" width="87" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(453, 577) scale(0.5833)">
+      <path d="M5.5 17.5L8.2 3.2c.2-.9 1.4-1 1.8-.2l3.1 6-7.6 8.5z" fill="#FFA000" />
+      <path d="M5.5 17.5l6.8-11.2 2 3.9-8.8 7.3z" fill="#F57C00" />
+      <path d="M5.5 17.5l11.2-10.3c.7-.6 1.8-.2 1.9.7l1 9.6-7.6 4.2-6.5-4.2z" fill="#FFCA28" />
+    </g>
+    <text x="473" y="587.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Firebase</text>
+
+    
+    <circle cx="44" cy="628" r="2.8" fill="#CBD5E1" />
+    <text x="54" y="631.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#CBD5E1">TOOLS &amp; OS</text>
+
+    
+    <rect x="166" y="614" width="69" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(174, 621) scale(0.5833)">
+      <path d="M12 2.8c-2.2 0-3.5 1.8-3.5 4.2 0 1.4.2 2.3-.5 3.3-1.4 2-2.7 3.8-2.7 6.2 0 2.5 1.9 3.9 6.7 3.9s6.7-1.4 6.7-3.9c0-2.4-1.3-4.2-2.7-6.2-.7-1-.5-1.9-.5-3.3 0-2.4-1.3-4.2-3.5-4.2z" fill="#0B1120" stroke="#94A3B8" stroke-width="1" />
+      <ellipse cx="12" cy="14.9" rx="4.2" ry="4.5" fill="#F8FAFC" />
+      <ellipse cx="10.4" cy="6.6" rx="1.15" ry="1.45" fill="#FFFFFF" />
+      <ellipse cx="13.6" cy="6.6" rx="1.15" ry="1.45" fill="#FFFFFF" />
+      <circle cx="10.7" cy="6.8" r="0.6" fill="#0F172A" />
+      <circle cx="13.3" cy="6.8" r="0.6" fill="#0F172A" />
+      <polygon points="10,8.7 14,8.7 12,10.9" fill="#FACC15" stroke="#D97706" stroke-width="0.4" stroke-linejoin="round" />
+      <ellipse cx="8.6" cy="19.6" rx="2.6" ry="1.35" fill="#FACC15" stroke="#D97706" stroke-width="0.4" />
+      <ellipse cx="15.4" cy="19.6" rx="2.6" ry="1.35" fill="#FACC15" stroke="#D97706" stroke-width="0.4" />
+    </g>
+    <text x="194" y="631.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Linux</text>
+
+    
+    <rect x="243" y="614" width="57" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(251, 621) scale(0.5833)">
+      <rect x="5.3" y="5.3" width="13.4" height="13.4" rx="2.2" fill="#F05032" transform="rotate(45 12 12)" />
+      <line x1="9.2" y1="6.4" x2="14.8" y2="12" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+      <line x1="12" y1="9.2" x2="12" y2="15.8" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+      <circle cx="12" cy="9.2" r="1.45" fill="#FFFFFF" />
+      <circle cx="14.8" cy="12" r="1.45" fill="#FFFFFF" />
+      <circle cx="12" cy="15.8" r="1.45" fill="#FFFFFF" />
+    </g>
+    <text x="271" y="631.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Git</text>
+
+    
+    <rect x="308" y="614" width="75" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(316, 621) scale(0.5833)">
+      <path fill-rule="evenodd" d="M12 2.2C6.5 2.2 2 6.7 2 12.2c0 4.4 2.9 8.2 6.8 9.5.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.6 0 0 .8-.3 2.7 1 .8-.2 1.7-.3 2.5-.3s1.7.1 2.5.3c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6.6.7 1 1.6 1 2.7 0 3.8-2.3 4.7-4.6 4.9.4.3.7.9.7 1.9v2.8c0 .3.2.6.7.5 4-1.3 6.8-5.1 6.8-9.5 0-5.5-4.5-10-10-10z" fill="#F8FAFC" />
+    </g>
+    <text x="336" y="631.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">GitHub</text>
+
+    
+    <rect x="391" y="614" width="106" height="28" rx="7" fill="#162238" stroke="#26354D" stroke-width="1" />
+    <g transform="translate(399, 621) scale(0.5833)">
+      <path d="M12 4.2a7.8 7.8 0 1 1-6.7 3.9" fill="none" stroke="#4285F4" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M4.3 4.2l1 4.1 4.2-.8" fill="none" stroke="#34A853" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M9.6 12h5.2M12.6 9.3l2.7 2.7-2.7 2.7" fill="none" stroke="#FBBC04" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+    <text x="419" y="631.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#E2E8F0">Apps Script</text>
+  </g>
+
+  <rect x="0.5" y="0.5" width="879" height="675" rx="21.5" fill="none" stroke="#1E293B" stroke-width="1" />
+</svg>
